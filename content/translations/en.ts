@@ -123,8 +123,8 @@ export const en: Messages = {
           text: "Records how I actually spend my time: sleep and training from Garmin, calendar events, and app and domain usage from ActivityWatch on my computers. An LLM fills gaps with suggestions I confirm, and every minute awake is rated as meaningful, neutral, or wasted. Each evening a review arrives on Telegram as a rendered timeline, timed from my own sleep data.",
         },
         {
-          title: "Finances and a trading bot that competes with me",
-          text: "A bridge to the unofficial internal API of my personal finance app mirrors accounts it cannot connect itself (through PSD2 open banking) and charts my net worth over time. A paper-trading bot reads the news every weekday morning and trades a play-money copy of my real portfolio on its own, so after a few months I will know whether it beats me and an MSCI World index fund.",
+          title: "Finances",
+          text: "A bridge to the unofficial internal API of my personal finance app mirrors accounts it cannot connect itself (through PSD2 open banking) and charts my net worth over time.",
         },
         {
           title: "Deep work laptop",

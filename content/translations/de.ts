@@ -122,8 +122,8 @@ export const de: Messages = {
           text: "Erfasst, womit ich meine Zeit wirklich verbringe: Schlaf und Training aus Garmin, Kalendertermine und genutzte Programme und Websites aus ActivityWatch auf meinen Rechnern. Ein Sprachmodell füllt Lücken mit Vorschlägen, die ich bestätige, und jede wache Minute gilt als sinnvoll, neutral oder verschwendet. Abends kommt ein Rückblick als gezeichnete Zeitleiste per Telegram, zeitlich abgestimmt auf meine eigenen Schlafdaten.",
         },
         {
-          title: "Finanzen und ein Trading-Bot, der gegen mich antritt",
-          text: "Eine Brücke zur inoffiziellen internen API meiner Finanz-App spiegelt Konten, die sie selbst nicht anbinden kann (über PSD2 Open Banking), und zeigt den Verlauf meines Vermögens. Ein Papierdepot-Bot liest werktags morgens die Nachrichten und handelt selbstständig mit einer Spielgeld-Kopie meines echten Depots; nach einigen Monaten zeigt sich, ob er besser ist als ich und ein MSCI-World-ETF.",
+          title: "Finanzen",
+          text: "Eine Brücke zur inoffiziellen internen API meiner Finanz-App spiegelt Konten, die sie selbst nicht anbinden kann (über PSD2 Open Banking), und zeigt den Verlauf meines Vermögens.",
         },
         {
           title: "Deep-Work-Laptop",
