@@ -183,8 +183,8 @@ export const PERSONAL_BESTS: PersonalBest[] = [
   },
   {
     event: '10k (XC)',
-    time: '31:57.1',
-    date: '2025-11',
+    time: '31:05.1',
+    date: '2026-11',
     meet: 'NCAA DII Central Region',
     xc: true,
   },
@@ -285,6 +285,17 @@ export const PROGRESSION_8K_XC: ProgressionPoint[] = [
 
 // -- Recent results timeline (chronological: newest first). Source: TFRRS. --
 export const RECENT_RESULTS: ResultEntry[] = [
+  {
+    date: '2026-11-21',
+    teamId: 'washburn',
+    meet: 'NCAA DII Central Region',
+    event: '10k',
+    time: '31:05.1',
+    place: '17th',
+    note: '10k PR',
+    championshipLevel: 'regional',
+    championshipNote: 'Team 3rd, qualified for Nationals',
+  },
   {
     date: '2026-11-07',
     teamId: 'washburn',
